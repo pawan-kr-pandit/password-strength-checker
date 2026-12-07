@@ -83,7 +83,7 @@ Each valid condition increases the overall score. Based on score percentage, the
 ## Project Structure
 
 ```text
-password-strength-checker-v2/
+password-strength-checker/
 ├── index.html      # Main UI markup
 ├── style.css       # Styling, themes, responsive design, background animation
 ├── script.js       # Validation logic, score calculation, interactions
@@ -136,7 +136,7 @@ The checker follows common password hardening principles inspired by real-world 
 - Numeric inclusion
 - Special symbol inclusion
 
-> Note: This is a frontend educational tool and does not replace full backend security enforcement policies.
+> **Security limitation:** The score is a simple rule checklist, not an estimate of resistance to cracking. Common or predictable passwords can score highly. Prefer long, unique passwords or passphrases and a trusted password manager. Use sample passwords when testing this educational tool.
 
 ---
 
@@ -160,3 +160,7 @@ The checker follows common password hardening principles inspired by real-world 
 ---
 
 If you found this project useful, consider giving it a star on GitHub.
+
+## License
+
+See [LICENSE](LICENSE).
